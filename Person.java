@@ -10,9 +10,9 @@ public class Person {
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
-    sb.append("Person:\n");
+    sb.append("[Person:\n");
     sb.append("  Name: " + name + "\n");
-    sb.append("  Age:  " + age);
+    sb.append("  Age:  " + age + "]");
     return sb.toString();
   }
 }
