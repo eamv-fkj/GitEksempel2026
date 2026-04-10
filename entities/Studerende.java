@@ -1,10 +1,10 @@
 package entities;
 
-public class Person {
+public class Studerende {
   private String name;
   private int age;
 
-  public Person(String name, int age) {
+  public Studerende(String name, int age) {
     this.name = name;
     this.age = age;
   }
