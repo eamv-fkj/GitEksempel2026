@@ -1,3 +1,4 @@
+import entities.Person;
 
 public class Main {
 

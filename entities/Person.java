@@ -1,3 +1,5 @@
+package entities;
+
 public class Person {
   private String name;
   private int age;
@@ -10,7 +12,7 @@ public class Person {
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
-    sb.append("[Person:\n");
+    sb.append("[entities.Person:\n");
     sb.append("  Name: " + name + "\n");
     sb.append("  Age:  " + age + "]");
     return sb.toString();
